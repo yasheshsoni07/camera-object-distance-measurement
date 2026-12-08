@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+*.zip
+experiments/screenshots/*.png
+video_covers/
+TASK14_REPORT_AND_STUDY_GUIDE.md
+.vscode/

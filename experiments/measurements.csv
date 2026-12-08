@@ -1,0 +1,16 @@
+timestamp,mode,object_label,actual_cm,estimated_cm,abs_error_cm,pct_error,pixel_size,focal_length_px,notes
+2026-12-08T19:41:24,1: OpenCV Contour,keyboard,50.0,50.0,0.01,0.02,1214.0,1411.76,calibrated
+2026-12-08T19:42:08,1: OpenCV Contour,keyboard,75.0,74.5,0.47,0.63,814.0,1411.76,calibrated
+2026-12-08T19:43:16,1: OpenCV Contour,keyboard,100.0,98.9,1.15,1.15,614.0,1411.76,calibrated
+2026-12-08T19:46:51,2: YOLO-Seg Multi-Object,keyboard,30.0,32.8,2.76,9.22,1637.1,1411.76,calibrated
+2026-12-08T19:46:27,2: YOLO-Seg Multi-Object,keyboard,55.0,52.7,2.30,4.18,1019.0,1411.76,calibrated
+2026-12-08T19:46:05,2: YOLO-Seg Multi-Object,keyboard,70.0,67.6,2.40,3.42,795.0,1411.76,calibrated
+2026-12-08T03:04:36,2: YOLO-Seg Multi-Object,bottle,50.0,46.8,3.18,6.35,255.0,1411.76,calibrated
+2026-12-08T03:06:43,2: YOLO-Seg Multi-Object,bottle,90.0,86.2,3.84,4.26,138.0,1411.76,calibrated
+2026-12-08T03:05:52,2: YOLO-Seg Multi-Object,bottle,100.0,92.2,7.85,7.85,130.0,1411.76,calibrated
+2026-12-08T22:04:41,1: OpenCV Contour,keyboard,75.0,75.6,0.56,0.75,806.0,1411.76,calibrated
+2026-12-08T22:04:44,1: OpenCV Contour,keyboard,75.0,74.1,0.90,1.20,819.0,1411.76,calibrated
+2026-12-08T22:08:07,1: OpenCV Contour,keyboard,50.0,49.4,0.60,1.20,1230.0,1411.76,calibrated
+2026-12-08T22:08:19,1: OpenCV Contour,keyboard,75.0,75.3,0.30,0.40,775.0,1411.76,calibrated
+2026-12-08T22:08:29,1: OpenCV Contour,keyboard,100.0,95.4,4.55,4.55,677.0,1411.76,calibrated
+2026-12-08T22:16:26,2: YOLO-Seg Multi-Object,bottle,50.0,47.0,3.04,6.08,254.1,1411.76,calibrated

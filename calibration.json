@@ -1,0 +1,14 @@
+{
+  "focal_length_px": 1411.76,
+  "frame_width": 1920,
+  "frame_height": 1080,
+  "reference_label": "bottle",
+  "reference_width_cm": 32.5,
+  "samples": [
+    {
+      "distance_cm": 50.0,
+      "pixel_width": 220.0,
+      "focal_length_px": 1411.76
+    }
+  ]
+}
